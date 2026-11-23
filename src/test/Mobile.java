@@ -1,0 +1,15 @@
+package test;
+
+import org.testng.annotations.Test;
+
+public class Mobile {
+	@Test
+	public void mobileLogin() {
+		System.out.println("mobileLogin");
+	}
+	
+	@Test
+	public void mobileLogout() {
+		System.out.println("mobileLogout");
+	}
+}
