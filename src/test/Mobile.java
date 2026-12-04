@@ -11,5 +11,6 @@ public class Mobile {
 	@Test
 	public void mobileLogout() {
 		System.out.println("mobileLogout");
+		System.out.println("New line added");
 	}
 }
