@@ -1,0 +1,19 @@
+2026-12-04 12:40:21.721: [INFO] CurrentProfilePath: D:\gitClone\gitdemo\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 12:40:21.721: [INFO] Profiles total count: 1
+2026-12-04 12:40:21.721: [INFO] Profile: name=Profile 1 path=D:\gitClone\gitdemo\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-04 12:40:21.721: [INFO] LastUsedProfileDir: D:\gitClone\gitdemo\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 12:40:21.721: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 12:40:21.721: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 12:40:21.721: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 12:40:21.721: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 12:40:38.666: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 12:47:15.766: [INFO] CurrentProfilePath: D:\gitClone\gitdemo\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 12:47:15.766: [INFO] Profiles total count: 1
+2026-12-04 12:47:15.766: [INFO] Profile: name=Profile 1 path=D:\gitClone\gitdemo\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-04T12:40:22.205Z
+2026-12-04 12:47:15.766: [INFO] LastUsedProfileDir: D:\gitClone\gitdemo\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 12:47:15.766: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\gitClone\gitdemo\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-04T12:40:22.205Z
+2026-12-04 12:47:15.766: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 12:47:15.766: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 12:47:15.766: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 12:47:15.766: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 12:56:59.098: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

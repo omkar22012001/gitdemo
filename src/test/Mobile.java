@@ -12,5 +12,6 @@ public class Mobile {
 	public void mobileLogout() {
 		System.out.println("mobileLogout");
 		System.out.println("New line added");
+		System.out.println("One more new line added but by the user");
 	}
 }
